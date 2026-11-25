@@ -11,7 +11,7 @@
     {
       "periodKey": "2026_q3",
       "periodLabel": "Q3 2026",
-      "rg8": 1.11,
+      "rg8": 1.1,
       "rg10": 0.96,
       "rg12": 0.85,
       "trend": "--",
@@ -57,7 +57,7 @@
       "rg10": 0.99,
       "rg12": 0.88,
       "trend": "--",
-      "marketCap": 499.4,
+      "marketCap": 499.3,
       "tangibleEquity": 169.6,
       "smoothedEarnings": 33.358,
       "earningsCV": 0.1393,
