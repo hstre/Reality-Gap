@@ -11,7 +11,7 @@
     {
       "periodKey": "2025_q3",
       "periodLabel": "Q3 2025",
-      "rg8": 0.1,
+      "rg8": 0.11,
       "rg10": 0.07,
       "rg12": 0.05,
       "trend": "--",
@@ -55,7 +55,7 @@
       "periodLabel": "Q3 2023",
       "rg8": 0.09,
       "rg10": 0.06,
-      "rg12": 0.04,
+      "rg12": 0.05,
       "trend": null,
       "marketCap": 0.5,
       "tangibleEquity": -6.1,
