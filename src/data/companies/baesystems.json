@@ -11,7 +11,7 @@
     {
       "periodKey": "2025_q4",
       "periodLabel": "Q4 2025",
-      "rg8": 4.41,
+      "rg8": 4.4,
       "rg10": 3.37,
       "rg12": 2.73,
       "trend": "++",
@@ -36,7 +36,7 @@
       "rg10": 2.22,
       "rg12": 1.8,
       "trend": "-",
-      "marketCap": 35.8,
+      "marketCap": 35.7,
       "tangibleEquity": -3.0,
       "smoothedEarnings": 1.9065,
       "earningsCV": 0.026,
