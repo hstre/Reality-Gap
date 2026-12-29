@@ -36,7 +36,7 @@
       "rg10": 3.06,
       "rg12": 1.97,
       "trend": "--",
-      "marketCap": 53.1,
+      "marketCap": 53.0,
       "tangibleEquity": -30.5,
       "smoothedEarnings": 4.7825,
       "earningsCV": 0.0168,
@@ -53,7 +53,7 @@
     {
       "periodKey": "2023_q4",
       "periodLabel": "Q4 2023",
-      "rg8": 10.67,
+      "rg8": 10.66,
       "rg10": 3.99,
       "rg12": 2.45,
       "trend": null,
